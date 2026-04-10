@@ -4,19 +4,10 @@ template:
     orbit_id: design-pipeline
     default_template: false
     created_from_branch: main
-    created_from_commit: 761bec3b055e775ef97a28e5c5d57ade5ac9c9ce
-    created_at: 2026-04-10T05:16:46Z
+    created_from_commit: 518aa4245814a20440ff3fe48ede149d00c813cc
+    created_at: 2026-04-10T05:19:17Z
 variables:
     SESSION_DIR:
         required: true
     STATE_DIR:
-        required: true
-    plans_dir:
-        description: Output directory for implementation plans
-        required: true
-    project_name:
-        description: Project name used in skill references and documentation
-        required: true
-    specs_dir:
-        description: Output directory for brainstorming design specs
         required: true
