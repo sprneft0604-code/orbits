@@ -1,11 +1,11 @@
 schema_version: 1
-kind: template
+kind: orbit_template
 template:
     orbit_id: design-pipeline
     default_template: false
-    created_from_branch: main
-    created_from_commit: 518aa4245814a20440ff3fe48ede149d00c813cc
-    created_at: 2026-04-10T05:19:17Z
+    created_from_branch: migrate-v04-templates
+    created_from_commit: 4a289c8e5ba43875f679a1d1df16fac6ab43cf12
+    created_at: 2026-04-10T13:05:13Z
 variables:
     SESSION_DIR:
         required: true

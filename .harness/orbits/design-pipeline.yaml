@@ -1,6 +1,6 @@
 id: design-pipeline
 description: Brainstorming and plan writing workflow for design-first development
-
 include:
-  - skills/brainstorming/**
-  - skills/writing-plans/**
+    - skills/brainstorming/**
+    - skills/writing-plans/**
+
