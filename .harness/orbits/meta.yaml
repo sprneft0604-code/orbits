@@ -1,5 +1,5 @@
 id: meta
 description: Skill authoring and testing methodology for creating new superpowers skills
-
 include:
-  - skills/writing-skills/**
+    - skills/writing-skills/**
+
