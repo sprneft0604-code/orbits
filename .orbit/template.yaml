@@ -1,0 +1,12 @@
+schema_version: 1
+kind: template
+template:
+    orbit_id: meta
+    default_template: false
+    created_from_branch: main
+    created_from_commit: 761bec3b055e775ef97a28e5c5d57ade5ac9c9ce
+    created_at: 2026-04-10T05:16:48Z
+variables:
+    project_name:
+        description: Project name used in skill references and documentation
+        required: true
