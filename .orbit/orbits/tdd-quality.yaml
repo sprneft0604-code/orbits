@@ -1,7 +1,0 @@
-id: tdd-quality
-description: TDD discipline, systematic debugging, and verification gates
-
-include:
-  - skills/test-driven-development/**
-  - skills/systematic-debugging/**
-  - skills/verification-before-completion/**
