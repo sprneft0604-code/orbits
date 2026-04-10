@@ -1,2 +1,2 @@
-@./skills/using-$project_name/SKILL.md
-@./skills/using-$project_name/references/gemini-tools.md
+@./skills/using-superpowers/SKILL.md
+@./skills/using-superpowers/references/gemini-tools.md

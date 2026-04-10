@@ -1,6 +1,6 @@
 # Installing Superpowers for Codex
 
-Enable $project_name skills in Codex via native skill discovery. Just clone and symlink.
+Enable superpowers skills in Codex via native skill discovery. Just clone and symlink.
 
 ## Prerequisites
 
@@ -8,52 +8,52 @@ Enable $project_name skills in Codex via native skill discovery. Just clone and 
 
 ## Installation
 
-1. **Clone the $project_name repository:**
+1. **Clone the superpowers repository:**
    ```bash
-   git clone https://github.com/obra/$project_name.git ~/.codex/$project_name
+   git clone https://github.com/obra/superpowers.git ~/.codex/superpowers
    ```
 
 2. **Create the skills symlink:**
    ```bash
    mkdir -p ~/.agents/skills
-   ln -s ~/.codex/$project_name/skills ~/.agents/skills/$project_name
+   ln -s ~/.codex/superpowers/skills ~/.agents/skills/superpowers
    ```
 
    **Windows (PowerShell):**
    ```powershell
    New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.agents\skills"
-   cmd /c mklink /J "$env:USERPROFILE\.agents\skills\$project_name" "$env:USERPROFILE\.codex\$project_name\skills"
+   cmd /c mklink /J "$env:USERPROFILE\.agents\skills\superpowers" "$env:USERPROFILE\.codex\superpowers\skills"
    ```
 
 3. **Restart Codex** (quit and relaunch the CLI) to discover the skills.
 
 ## Migrating from old bootstrap
 
-If you installed $project_name before native skill discovery, you need to:
+If you installed superpowers before native skill discovery, you need to:
 
 1. **Update the repo:**
    ```bash
-   cd ~/.codex/$project_name && git pull
+   cd ~/.codex/superpowers && git pull
    ```
 
 2. **Create the skills symlink** (step 2 above) — this is the new discovery mechanism.
 
-3. **Remove the old bootstrap block** from `~/.codex/AGENTS.md` — any block referencing `$project_name-codex bootstrap` is no longer needed.
+3. **Remove the old bootstrap block** from `~/.codex/AGENTS.md` — any block referencing `superpowers-codex bootstrap` is no longer needed.
 
 4. **Restart Codex.**
 
 ## Verify
 
 ```bash
-ls -la ~/.agents/skills/$project_name
+ls -la ~/.agents/skills/superpowers
 ```
 
-You should see a symlink (or junction on Windows) pointing to your $project_name skills directory.
+You should see a symlink (or junction on Windows) pointing to your superpowers skills directory.
 
 ## Updating
 
 ```bash
-cd ~/.codex/$project_name && git pull
+cd ~/.codex/superpowers && git pull
 ```
 
 Skills update instantly through the symlink.
@@ -61,7 +61,7 @@ Skills update instantly through the symlink.
 ## Uninstalling
 
 ```bash
-rm ~/.agents/skills/$project_name
+rm ~/.agents/skills/superpowers
 ```
 
-Optionally delete the clone: `rm -rf ~/.codex/$project_name`.
+Optionally delete the clone: `rm -rf ~/.codex/superpowers`.

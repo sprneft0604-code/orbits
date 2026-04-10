@@ -12,6 +12,5 @@ include:
   - gemini-extension.json
   - GEMINI.md
 
-shared_scope:
   - package.json
   - LICENSE
