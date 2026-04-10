@@ -1,0 +1,17 @@
+id: core
+description: Superpowers bootstrap - skill discovery, session hooks, and platform plugin configs
+
+include:
+  - skills/using-superpowers/**
+  - hooks/**
+  - commands/**
+  - .claude-plugin/**
+  - .cursor-plugin/**
+  - .codex/**
+  - .opencode/**
+  - gemini-extension.json
+  - GEMINI.md
+
+shared_scope:
+  - package.json
+  - LICENSE
