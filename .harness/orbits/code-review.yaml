@@ -1,7 +1,7 @@
 id: code-review
 description: Code review requesting, receiving, and reviewer agent definition
-
 include:
-  - skills/requesting-code-review/**
-  - skills/receiving-code-review/**
-  - agents/**
+    - skills/requesting-code-review/**
+    - skills/receiving-code-review/**
+    - agents/**
+
