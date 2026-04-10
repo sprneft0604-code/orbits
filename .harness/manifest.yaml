@@ -1,0 +1,11 @@
+schema_version: 1
+kind: orbit_template
+template:
+    orbit_id: core
+    default_template: false
+    created_from_branch: migrate-v04-templates
+    created_from_commit: 4a289c8e5ba43875f679a1d1df16fac6ab43cf12
+    created_at: 2026-04-10T13:05:08Z
+variables:
+    env:
+        required: true
