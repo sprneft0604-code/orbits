@@ -21,11 +21,11 @@ Follow this priority order:
 
 ```bash
 # Check in priority order
-ls -d $worktree_dir 2>/dev/null     # Preferred (hidden)
+ls -d .worktrees 2>/dev/null     # Preferred (hidden)
 ls -d worktrees 2>/dev/null      # Alternative
 ```
 
-**If found:** Use that directory. If both exist, `$worktree_dir` wins.
+**If found:** Use that directory. If both exist, `.worktrees` wins.
 
 ### 2. Check CLAUDE.md
 
@@ -42,21 +42,21 @@ If no directory exists and no CLAUDE.md preference:
 ```
 No worktree directory found. Where should I create worktrees?
 
-1. $worktree_dir/ (project-local, hidden)
-2. ~/.config/$project_name/worktrees/<project-name>/ (global location)
+1. .worktrees/ (project-local, hidden)
+2. ~/.config/superpowers/worktrees/<project-name>/ (global location)
 
 Which would you prefer?
 ```
 
 ## Safety Verification
 
-### For Project-Local Directories ($worktree_dir or worktrees)
+### For Project-Local Directories (.worktrees or worktrees)
 
 **MUST verify directory is ignored before creating worktree:**
 
 ```bash
 # Check if directory is ignored (respects local, global, and system gitignore)
-git check-ignore -q $worktree_dir 2>/dev/null || git check-ignore -q worktrees 2>/dev/null
+git check-ignore -q .worktrees 2>/dev/null || git check-ignore -q worktrees 2>/dev/null
 ```
 
 **If NOT ignored:**
@@ -68,7 +68,7 @@ Per Jesse's rule "Fix broken things immediately":
 
 **Why critical:** Prevents accidentally committing worktree contents to repository.
 
-### For Global Directory (~/.config/$project_name/worktrees)
+### For Global Directory (~/.config/superpowers/worktrees)
 
 No .gitignore verification needed - outside project entirely.
 
@@ -85,11 +85,11 @@ project=$(basename "$(git rev-parse --show-toplevel)")
 ```bash
 # Determine full path
 case $LOCATION in
-  $worktree_dir|worktrees)
+  .worktrees|worktrees)
     path="$LOCATION/$BRANCH_NAME"
     ;;
-  ~/.config/$project_name/worktrees/*)
-    path="~/.config/$project_name/worktrees/$project/$BRANCH_NAME"
+  ~/.config/superpowers/worktrees/*)
+    path="~/.config/superpowers/worktrees/$project/$BRANCH_NAME"
     ;;
 esac
 
@@ -145,9 +145,9 @@ Ready to implement <feature-name>
 
 | Situation | Action |
 |-----------|--------|
-| `$worktree_dir/` exists | Use it (verify ignored) |
+| `.worktrees/` exists | Use it (verify ignored) |
 | `worktrees/` exists | Use it (verify ignored) |
-| Both exist | Use `$worktree_dir/` |
+| Both exist | Use `.worktrees/` |
 | Neither exists | Check CLAUDE.md → Ask user |
 | Directory not ignored | Add to .gitignore + commit |
 | Tests fail during baseline | Report failures + ask |
@@ -180,13 +180,13 @@ Ready to implement <feature-name>
 ```
 You: I'm using the using-git-worktrees skill to set up an isolated workspace.
 
-[Check $worktree_dir/ - exists]
-[Verify ignored - git check-ignore confirms $worktree_dir/ is ignored]
-[Create worktree: git worktree add $worktree_dir/auth -b feature/auth]
+[Check .worktrees/ - exists]
+[Verify ignored - git check-ignore confirms .worktrees/ is ignored]
+[Create worktree: git worktree add .worktrees/auth -b feature/auth]
 [Run npm install]
 [Run npm test - 47 passing]
 
-Worktree ready at /Users/jesse/myproject/$worktree_dir/auth
+Worktree ready at /Users/jesse/myproject/.worktrees/auth
 Tests passing (47 tests, 0 failures)
 Ready to implement auth feature
 ```
