@@ -1,0 +1,7 @@
+id: execution
+description: Plan execution via subagents, inline execution, and parallel dispatch
+
+include:
+  - skills/subagent-driven-development/**
+  - skills/executing-plans/**
+  - skills/dispatching-parallel-agents/**
