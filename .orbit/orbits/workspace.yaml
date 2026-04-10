@@ -1,0 +1,6 @@
+id: workspace
+description: Git worktree isolation and branch finishing workflow
+
+include:
+  - skills/using-git-worktrees/**
+  - skills/finishing-a-development-branch/**
