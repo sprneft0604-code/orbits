@@ -1,0 +1,9 @@
+schema_version: 1
+kind: orbit_template
+template:
+    orbit_id: sp-plan
+    default_template: false
+    created_from_branch: sp-plan
+    created_from_commit: 41cee8cd50f9feee32b482e14b1781fb5d3782d4
+    created_at: 2026-04-10T13:51:37Z
+variables: {}
